@@ -1,0 +1,188 @@
+DUSKLINE: КТО ЧТО СДЕЛАЛ
+
+Игра не связана с марками автомобилей. Города сделаны по мотивам, номера, полиция и люди вымышлены.
+
+МОДЕЛИ по лицензии Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Для игры доработаны: разобраны на части, облегчены, перекрашены, добавлены стёкла, огни, салон, снег.
+
+  BMW E39 Free, автор Black Snow
+    https://sketchfab.com/3d-models/bmw-e39-free-531a5a93da5d493d9918eb36f011c20d
+  BMW 7-series (F01), автор Black Snow
+    https://sketchfab.com/3d-models/bmw-7-series-f01-0806c39847ae42e5996917f50527dda0
+  Mersedes-Benz S-class W221, автор Black Snow
+    https://sketchfab.com/3d-models/mersedes-benz-s-class-w221-6b1c0ad55406406a8cf8177dc0a4f2b9
+  Kamaz 6520-B2, автор mickeleanjelo
+    https://sketchfab.com/3d-models/kamaz-6520-b2-4dd8ff756a8f43939ca22ea5f2706d16
+  Zil130, автор mickeleanjelo
+    https://sketchfab.com/3d-models/zil130-97940ee2c7d648b7ad98ecdbe9631fe0
+  low-poly Daewoo Lanos, автор D_U
+    https://sketchfab.com/3d-models/low-poly-daewoo-lanos-537cf27c1f354cd79c4d990759d2da4c
+  UAZ 452 (Classic-Bukhanochka), автор zhe_kan
+    https://sketchfab.com/3d-models/uaz-452-classic-bukhanochka-7d032b2a497d47e9aa3759520c76b8b9
+  Ziu 9, автор Randonavt
+    https://sketchfab.com/3d-models/ziu-9-3160207c7edc4f81989a64c9b693f2a6
+  Tatra t3 tram, автор Randonavt
+    https://sketchfab.com/3d-models/tatra-t3-tram-479379ebb46e452ab9b1d8afc61b6faa
+  MAZ-203, автор Revan20
+    https://sketchfab.com/3d-models/maz-203-5aa27565fd974c71a7a0ef54c902215a
+  Lada Niva, автор tiunov.se
+    https://sketchfab.com/3d-models/lada-niva-5a83c0cc63df418fa5bb9a2bf98dc9a6
+  Renault Logan, автор tiunov.se
+    https://sketchfab.com/3d-models/renault-logan-f5ae16799df040d88ad155fb3fc7aacb
+  Москвич 408, автор tiunov.se
+    https://sketchfab.com/3d-models/408-32c17732fa9f4ff2bf8d5055400f1b62
+  ВАЗ СеАЗ КамАЗ-1111 и Астро 11301, автор tiunov.se
+    https://sketchfab.com/3d-models/1111-11301-3dba3574467c4952a771fe8a5901253d
+  2024 Gazel NEXT Ambulance, автор Res1n
+    https://sketchfab.com/3d-models/2024-gazel-next-ambulance-dc57ce22945a4a3992a9483dbd19824b
+  Linden, Elm, Petiolate oak, Poplar, Silver willow, Pine, Larch, Blue spruce tree, автор Georgeous
+    https://sketchfab.com/intice184
+  Gravel Rally tree pack (27 trees, 3 seasons), автор deni_spa
+    https://sketchfab.com/3d-models/gravel-rally-tree-pack-27-trees-3-seasons-65da19fc1a4449a988f8dbaf2513ae59
+  Maple trees pack (lowpoly, game ready, LODs), автор LOLIPOP
+    https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0
+  Realistic HD Red horse chestnut (28/30), автор PlantCatalog
+    https://sketchfab.com/3d-models/realistic-hd-red-horse-chestnut-2830-dcba8b6ad14144f388d5a68002ccd57f
+  Saint Basil's Cathedral 3D Model, автор Dinendra Neyo
+    https://sketchfab.com/3d-models/saint-basils-cathedral-3d-model-fb52c0ba7ab24c43a9c89530be24a695
+
+  Ель, автор BlenderTimer, условия Pixabay
+    https://pixabay.com/service/license-summary/
+
+ЛЮДИ
+  Тела, лица и часть движений: Microsoft Rocketbox, лицензия MIT, полный текст в data/people/LICENSE.txt
+    https://github.com/microsoft/Microsoft-Rocketbox
+  Строй, подъём с земли, регулировщик, хромота: CMU Graphics Lab Motion Capture Database.
+    The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+ПОВЕРХНОСТИ И НЕБО
+  Poly Haven, https://polyhaven.com, лицензия CC0
+
+БУКВЫ
+  Roboto, авторы The Roboto Project Authors, лицензия SIL Open Font License 1.1, https://openfontlicense.org
+
+ФИЗИКА ПО КНИГАМ И СТАТЬЯМ
+  Сила шины: формула Пацейки. Прочность деревьев: Dorren, Berger, 2006. Осадка колеса в снегу и грунте: Беккер.
+
+РАДИО
+  Открытые потоки станций через каталог radio-browser.info. Права на эфир у самих станций.
+
+ДОРОЖНЫЕ ЗНАКИ
+  Рисунки с Викисклада, переведены из SVG в общий лист, сами рисунки не менялись.
+
+  Главная дорога: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_2.1.svg
+  Уступите дорогу: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_2.4.svg
+  STOP: Nikolaev ec06ffa5, font by Alexander Sapozhnikov, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_2.5.svg
+  Пешеходный переход: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.19.1.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-20.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-40.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-60.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-70.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-90.svg
+  Стоянка запрещена: 3.28.png: User:Юкатан derivative work: Beao, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.28.svg
+  Остановка запрещена: 3.27.png: User:Юкатан derivative work: Beao, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.27.svg
+  Место остановки автобуса и (или) троллейбуса: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.16.svg
+  Место остановки трамвая: Popadius, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.17.svg
+  Дети: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.23.svg
+  Скользкая дорога: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.15.svg
+  Светофорное регулирование: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.8.svg
+  Пересечение со второстепенной дорогой: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_2.3.1.svg
+  Круговое движение: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_4.3.svg
+  Въезд запрещён: User:Flrn, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.1.svg
+  Парковка (парковочное место): Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_6.4_A.svg
+  Начало населённого пункта: Duskline · Inter Bold, CC0
+    
+  Конец населённого пункта: Duskline · Inter Bold, CC0
+    
+  Искусственная неровность: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.17.svg
+  Фотовидеофиксация: Miha Ulanov, CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File:6.22_Russian_road_sign.svg
+  Опасный поворот: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.11.1.svg
+  Дикие животные: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.27.svg
+  Обгон запрещён: 3.20.png: User:Юкатан derivative work: Rudloff (talk), CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.20.svg
+  Движение прямо: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_4.1.1.svg
+  Направление поворота: Aleksej Tikhin, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.34.1_B.svg
+  Жилая зона: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.21.svg
+  Конец жилой зоны: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.22.svg
+  Примыкание второстепенной дороги: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_2.3.2.svg
+  Пересечение с круговым движением: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.7.svg
+  Пересечение с трамвайной линией: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.5.svg
+  Ограничение скорости: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.24-30.svg
+  Конец всех ограничений: Original: Юкатан Vector: Rudloff, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.31.svg
+  Разворот запрещен: Nikolaev ec06ffa5, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.19.svg
+  Поворот налево запрещен: Nikolaev ec06ffa5, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.18.2.svg
+  Движение грузовых автомобилей запрещено: User:Flrn, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.4.svg
+  Ограничение массы: User:Flrn, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_3.11.svg
+  Объезд препятствия справа: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_4.2.1.svg
+  Крутой спуск: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.13.svg
+  Крутой подъем: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.14.svg
+  Опасные повороты: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.12.1.svg
+  Перегон скота: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.26.svg
+  Опасная обочина: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.19.svg
+  Выброс гравия: Юкатан, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_1.18.svg
+  Автозаправочная станция: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.3.svg
+  Пункт питания: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.7.svg
+  Больница: Gigillo83, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.2.svg
+  Техническое обслуживание автомобилей: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.4.svg
+  Мойка автомобилей: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.5.svg
+  Пост дорожно-патрульной службы: Юкатан, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_7.12.svg
+  Работает эвакуатор: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_8.24.svg
+  Зона действия: Nikolaev ec06ffa5, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_8.2.1.svg
+  Расстояние до объекта: User:Flrn, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_8.1.1.svg
+  Влажное, заснеженное (обледенелое) покрытие: WWBM, общественное достояние
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_8.16.2.svg
+  Место стоянки легковых такси: Nikolaev ec06ffa5, font by Alexander Sapozhnikov, CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File:RU_road_sign_5.18.svg
