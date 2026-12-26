@@ -49,9 +49,20 @@ DUSKLINE. АВТОРЫ
   Ель, автор BlenderTimer, условия Pixabay
     https://pixabay.com/service/license-summary/
 
+КУПЛЕННЫЕ МОДЕЛИ, лицензия CGTrader Royalty Free
+  Их можно показывать в игре, но нельзя доставать из неё и раздавать. Поэтому файлы этих машин закрыты.
+  ВАЗ-2107, автор Pixial
+  Lada Vesta, автор vital-krig
+  Skoda Octavia RS 2025, автор RDA-3Design
+
+СВОИ МОДЕЛИ
+  Навеска снегоуборщика (отвал, бункер, разбрасыватель, щётка, маячки) и колёса Ланоса, МАЗа и ЗИЛа сделаны для этой игры.
+
 ЛЮДИ
-  Тела, лица и часть движений: Microsoft Rocketbox, лицензия MIT, полный текст в data/people/LICENSE.txt
+  Тела, лица, брюки, обувь и часть движений: Microsoft Rocketbox, лицензия MIT, полный текст в data/people/LICENSE.txt
     https://github.com/microsoft/Microsoft-Rocketbox
+  Зимняя одежда, шапки, шарфы, сумки и форма: набор Duskline Winter People, лицензия CC0. Основа набора: MakeHuman Community, CC0
+    http://www.makehumancommunity.org
   Строй, подъём с земли, регулировщик, хромота: CMU Graphics Lab Motion Capture Database.
     The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 
