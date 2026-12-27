@@ -56,7 +56,7 @@ DUSKLINE. АВТОРЫ
   Skoda Octavia RS 2025, автор RDA-3Design
 
 СВОИ МОДЕЛИ
-  Навеска снегоуборщика (отвал, бункер, разбрасыватель, щётка, маячки) и колёса Ланоса, МАЗа и ЗИЛа сделаны для этой игры.
+  Навеска снегоуборщика (отвал, бункер, разбрасыватель, щётка, маячки), колёса Ланоса, МАЗа и ЗИЛа, мачты с прожекторами на площади сделаны для этой игры.
 
 ЛЮДИ
   Тела, лица, брюки, обувь и часть движений: Microsoft Rocketbox, лицензия MIT, полный текст в data/people/LICENSE.txt
@@ -69,8 +69,16 @@ DUSKLINE. АВТОРЫ
 ПОВЕРХНОСТИ И НЕБО
   Poly Haven, https://polyhaven.com, лицензия CC0
 
-БУКВЫ
-  Roboto, авторы The Roboto Project Authors, лицензия SIL Open Font License 1.1, https://openfontlicense.org
+БУКВЫ И ЗНАЧКИ
+  Лицензия шрифтов: SIL Open Font License 1.1, https://openfontlicense.org
+  Golos Text, авторы The Golos Text Project Authors (Paratype)
+    https://github.com/googlefonts/golos-text
+  Fira Sans Condensed, авторы The Mozilla Foundation и Telefonica S.A.
+    https://github.com/mozilla/Fira
+  Roboto, авторы The Roboto Project Authors: надписи на машинах и вывесках
+    https://github.com/googlefonts/roboto
+  Phosphor Icons, Copyright (c) 2023 Phosphor Icons, лицензия MIT
+    https://github.com/phosphor-icons/core
 
 ФИЗИКА ПО КНИГАМ И СТАТЬЯМ
   Сила шины: формула Пацейки. Прочность деревьев: Dorren, Berger, 2006. Осадка колеса в снегу и грунте: Беккер.
