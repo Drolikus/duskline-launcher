@@ -58,6 +58,8 @@ DUSKLINE. АВТОРЫ
   Москва: Кремль, собор Василия Блаженного, ГУМ, Исторический музей, здания ГУВД и ГИБДД.
   Санкт-Петербург: Зимний дворец, Главный штаб, Александровская колонна, Адмиралтейство, Исаакиевский и Казанский соборы, Спас на Крови,
     Медный всадник, Петропавловская крепость, Биржа и Ростральные колонны, Дворцовый мост, Московский вокзал, кони Аничкова моста, башня у залива.
+  Киев: Софийский и Михайловский соборы, Андреевская церковь, Лавра, Родина-мать, Золотые ворота, Оперный театр, университет,
+    Мариинский дворец, площадь Независимости с колонной и гостиницей, Арка дружбы.
   Всё это построено по открытым размерам и снимкам.
 
 ЛЮДИ
@@ -213,6 +215,62 @@ DUSKLINE. АВТОРЫ
     
   Конец населённого пункта: Duskline · Inter Bold, CC0
     
+  Пешеходный переход впереди: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.32.svg
+  Ограничение скорости: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_3.29-050.svg
+  Остановка автобуса: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.45.1.svg
+  Остановка трамвая: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.46.1.svg
+  Остановка троллейбуса: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.47.1.svg
+  Светофор: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.24.svg
+  Парковка: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.42.1.svg
+  Начало населённого пункта: Duskline · Inter Bold, CC0
+    
+  Конец населённого пункта: Duskline · Inter Bold, CC0
+    
+  Бугор: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.11.svg
+  Камера контроля: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.76.svg
+  Опасный поворот направо: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.1.svg
+  Опасный поворот налево: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.2.svg
+  Круговое движение впереди: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.19.svg
+  Пересечение с трамвайными путями: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.20.svg
+  Разворот запрещён: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_3.24.svg
+  Поворот налево запрещён: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_3.23.svg
+  Грузовым автомобилям въезд запрещён: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_3.3.svg
+  Объезд справа: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_4.7.svg
+  Крутой подъём: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.6_(1991%E2%80%932021).svg
+  Несколько поворотов: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.3.1.svg
+  Выброс камней: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_1.14.svg
+  Автозаправні станції: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_6.7.1.svg
+  Автосервис: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_6.5.svg
+  Автомойка: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_6.6.svg
+  Справочная служба: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_6.9.svg
+  Гололедица: WWBM, CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_7.12.svg
+  Стоянка такси: Government of Ukraine, общественное достояние
+    https://commons.wikimedia.org/wiki/File:UA_road_sign_5.48.svg
 
 ПРОГРАММЫ
   miniupnpc, автор Thomas Bernard, https://miniupnp.tuxfamily.org: просит роутер открыть порт. Лицензия BSD 3-Clause:
