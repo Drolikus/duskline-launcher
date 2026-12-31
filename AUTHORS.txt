@@ -43,8 +43,6 @@ DUSKLINE. АВТОРЫ
     https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0
   Realistic HD Red horse chestnut (28/30), автор PlantCatalog
     https://sketchfab.com/3d-models/realistic-hd-red-horse-chestnut-2830-dcba8b6ad14144f388d5a68002ccd57f
-  Saint Basil's Cathedral 3D Model, автор Dinendra Neyo
-    https://sketchfab.com/3d-models/saint-basils-cathedral-3d-model-fb52c0ba7ab24c43a9c89530be24a695
 
   Ель, автор BlenderTimer, условия Pixabay
     https://pixabay.com/service/license-summary/
@@ -57,7 +55,10 @@ DUSKLINE. АВТОРЫ
 
 СВОИ МОДЕЛИ
   Навеска снегоуборщика (отвал, бункер, разбрасыватель, щётка, маячки), колёса Ланоса, МАЗа и ЗИЛа, мачты с прожекторами на площади сделаны для этой игры.
-  Кремль, ГУМ, Исторический музей, здания ГУВД и ГИБДД построены для этой игры по открытым размерам и снимкам.
+  Москва: Кремль, собор Василия Блаженного, ГУМ, Исторический музей, здания ГУВД и ГИБДД.
+  Санкт-Петербург: Зимний дворец, Главный штаб, Александровская колонна, Адмиралтейство, Исаакиевский и Казанский соборы, Спас на Крови,
+    Медный всадник, Петропавловская крепость, Биржа и Ростральные колонны, Дворцовый мост, Московский вокзал, кони Аничкова моста, башня у залива.
+  Всё это построено по открытым размерам и снимкам.
 
 ЛЮДИ
   Тела, лица, брюки, обувь и часть движений: Microsoft Rocketbox, лицензия MIT, полный текст в data/people/LICENSE.txt
@@ -208,6 +209,10 @@ DUSKLINE. АВТОРЫ
     https://commons.wikimedia.org/wiki/File:RU_road_sign_8.16.2.svg
   Место стоянки легковых такси: Nikolaev ec06ffa5, font by Alexander Sapozhnikov, CC BY-SA 3.0
     https://commons.wikimedia.org/wiki/File:RU_road_sign_5.18.svg
+  Начало населённого пункта: Duskline · Inter Bold, CC0
+    
+  Конец населённого пункта: Duskline · Inter Bold, CC0
+    
 
 ПРОГРАММЫ
   miniupnpc, автор Thomas Bernard, https://miniupnp.tuxfamily.org: просит роутер открыть порт. Лицензия BSD 3-Clause:
